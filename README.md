@@ -12,6 +12,15 @@ Mais de 5 anos criando APIs, integrações e filas para pagamentos, criptoativos
 | [my-wallet-buddy-back](https://github.com/victorleles12/my-wallet-buddy-back) | API de controle de gastos da família, com NestJS e PostgreSQL |
 | [cv-sob-medida](https://github.com/victorleles12/cv-sob-medida) | Adapta o currículo a cada vaga (em desenvolvimento) |
 
+## Apps publicados
+
+Criados e publicados por mim na Google Play, pela VGL Tecnologia, com Flutter:
+
+- **[Fixa](https://play.google.com/store/apps/details?id=com.vgltec.fixa)**: flashcards offline com repetição espaçada (FSRS) e importação do Anki.
+- **[Meu Rebanho](https://play.google.com/store/apps/details?id=com.vgltec.meurebanho)**: controle de gado offline, com pesagem, vacinas e relatórios em PDF.
+
+Outros apps em [vgltec.com.br](https://vgltec.com.br/aplicativos.html).
+
 ## Tecnologias
 
 **Back-end:** Node.js, TypeScript, NestJS, AdonisJS<br>
