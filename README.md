@@ -1,39 +1,22 @@
-<h1>Victor Leles</h1>
+# Victor Leles
 
-<p>Olá! Seja bem-vindo ao meu perfil do GitHub. Aqui você encontrará informações sobre mim e minhas habilidades como desenvolvedor.</p>
+**Desenvolvedor back-end** · Node.js, TypeScript e NestJS · São Paulo
 
-<h2>Sobre mim</h2>
+Mais de 5 anos criando APIs, integrações e filas para pagamentos, criptoativos, delivery e CRM. Hoje também estudo IA aplicada.
 
-<p>Meu nome é Victor Leles e sou um desenvolvedor Backend especializado em Node.js. Além disso, possuo formação técnica em desenvolvimento de sistemas e projetos multimídia. Sou apaixonado por tecnologia e estou constantemente buscando aprender novas habilidades e aprimorar meu conhecimento.</p>
+## Projetos
 
-<h2>Habilidades</h2>
+| Projeto | O que é |
+|---|---|
+| [rag-cdc](https://github.com/victorleles12/rag-cdc) | Responde perguntas sobre o Código de Defesa do Consumidor e cita o artigo. Artigo certo entre os 5 primeiros em 26 de 30 perguntas |
+| [my-wallet-buddy-back](https://github.com/victorleles12/my-wallet-buddy-back) | API de controle de gastos da família, com NestJS e PostgreSQL |
+| [cv-sob-medida](https://github.com/victorleles12/cv-sob-medida) | Adapta o currículo a cada vaga (em desenvolvimento) |
 
-<h3>Backend</h3>
-<ul>
-  <li>Node.js ⚡️</li>
-  <li>NestJS 🦅</li>
-  <li>AdonisJs 🌳</li>
-  <li>TypeScript 🌐</li>
-</ul>
+## Tecnologias
 
-<h3>Banco de Dados</h3>
-<ul>
-  <li>MySQL 🐬</li>
-  <li>PostgreSQL 🐘</li>
-</ul>
+**Back-end:** Node.js, TypeScript, NestJS, AdonisJS<br>
+**Dados:** PostgreSQL, MySQL, MongoDB, DynamoDB, Redis<br>
+**Filas e nuvem:** SQS, RabbitMQ, AWS Lambda, Docker<br>
+**IA:** RAG, embeddings, Qdrant, Ollama
 
-<h3>Frontend</h3>
-<ul>
-  <li>JavaScript 💻</li>
-  <li>React.js ⚛️</li>
-</ul>
-
-<h2>Contato</h2>
-
-<p>
-  LinkedIn: <a href="https://www.linkedin.com/in/seu_perfil">Linkedin</a>
-</p>
-
-<p>
-  Fique à vontade para explorar meus repositórios e entrar em contato caso queira colaborar ou discutir projetos interessantes. Obrigado por visitar meu perfil!
-</p>
+[LinkedIn](https://www.linkedin.com/in/victor-leles-b4133b57)
